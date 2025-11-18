@@ -1,0 +1,180 @@
+.btn-primary-btn {
+	background-color: transparent;
+	color: #1c98f3;
+	border-radius: 10px;
+	border: 1px solid #1c98f3;
+}
+.btn-primary-bg-btn {
+	background-color: #0fb3c8;
+	color: #fff;
+	border-radius: 10px;
+	border: 1px solid #0fb3c8;
+}
+.container {
+	max-width: 1160px;
+}
+.hero-text-body {
+	padding: 10%;
+	height: 100%;
+	justify-content: center;
+	display: flex;
+	align-content: center;
+	align-items: center;
+}
+
+headerx{
+  position:fixed;
+  width: 100%;
+  text-align: center;
+  font-size: 40px;
+  line-height: 108px;
+  height: 108px;
+  background: #335C7D;
+  color: #fff;
+  font-family: 'PT Sans', sans-serif;
+  transition: all 0.4s ease;
+}
+
+header {
+	position: fixed !important;
+	z-index: 9999 !important;
+  width: 100%;
+  text-align: center;
+}
+
+header.sticky {
+ background-color: rgb(255 255 255 / var(--tw-bg-opacity)) !important;
+	--tw-bg-opacity: 0.8 !important;
+	transition-property: color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter !important;
+	transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter !important;
+	transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter !important;
+	transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1) !important;
+	transition-duration: 150ms !important;
+	-webkit-backdrop-filter: blur(5px);
+	backdrop-filter: blur(5px);
+	box-shadow: inset 0 -1px 0 0 rgba(0, 0, 0, 0.1);
+    
+
+
+}
+.home-banner .hero-nav .active{
+	position: relative;
+}
+.home-banner .hero-nav .active h3{
+	 color:#1c98f3
+}
+.home-banner .hero-nav .active::after {
+	position: absolute;
+	content: '';
+	width: 40%;
+	height: 4px;
+	background: #1c98f3;
+	bottom: -12px;
+	left: 0px;
+}
+
+.home-banner .navlist{
+	position: relative;
+}
+.home-banner .navlist::before{
+	padding: 6px;
+	text-align: center;
+	border-radius: 10px;
+	box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+	transition: all 0.3s ease-in-out;
+}
+
+.Ancounter .Ancounterdata{ position: relative;}
+.Ancounter .Ancounterdata::after {
+	position: absolute;
+	content: '';
+	width: 55%;
+	height: 7px;
+	background: #1c98f3;
+	bottom: 15px;
+	left: 25%;
+	border-radius: 10px;
+}
+.services-section {
+	position: relative;
+	min-height: 500px;
+}
+.services-section::after {
+	content: '';
+	position: absolute;
+	background-color: transparent;
+	background-image: url('../img/Service-bg2.webp');
+	background-position: center;
+	background-size: cover;
+	right: 0;
+	top: 80px;
+	height: 100%;
+	width: 33%;
+	z-index: 0;
+}
+.service-area {
+	position: relative;
+	display: block;
+	background: linear-gradient(180deg, #e6f9fe 0, #fff 70.5%);
+	
+}
+.ServicesCrsl{
+	z-index: 999;
+  position: relative;
+}
+.ServicesCrsl .ServicesCrslinner{ position: relative; left: 50;}
+.visonicon {
+	width: 20px;
+	height: 20px;
+	padding: 20px;
+	border-radius: 50%;
+}
+.visonicon i {
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+	line-height: 22px;
+	color: #fff;
+	justify-content: center;
+	display: flex;
+	align-items: center;
+}
+
+.item-shadow::before {
+	content: '';
+	position: absolute;
+	z-index: 0;
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	background: -webkit-linear-gradient(top, rgba(0,0,0,0) 46%,rgba(0,0,0,0.9) 100%);
+	/* background: linear-gradient(to bottom, rgba(0,0,0,0) 46%,rgba(0,0,0,0.6) 100%); */
+	border-bottom-right-radius: 15px;
+	border-bottom-left-radius: 15px;
+}
+.cas-studies-data {
+	position: absolute;
+	z-index: 2;
+	left: 0;
+	/* top: 0px; */
+	width: 100.1%;
+	height: 100%;
+	padding: 0rem 2rem;
+	-webkit-transition: 0.5s ease;
+	-o-transition: 0.5s ease;
+	transition: 0.5s ease;
+	bottom: 0;
+	height: 100px;
+}
+.case-studies-lst2 .case-studies-img {
+	height: 214px;
+	border-radius: 15px;
+	overflow: hidden;
+}
+
+.case-studies-lst3 .case-studies-img {
+	height: 138px;
+	border-radius: 15px;
+	overflow: hidden;
+}
